@@ -1,0 +1,317 @@
+[
+  {
+    "model": "newsapp.category",
+    "pk": 1,
+    "fields": {
+      "name": "Technology",
+      "slug": "technology",
+      "description": "Latest technology news, gadgets, and innovations",
+      "color": "#3B82F6",
+      "is_active": true,
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "newsapp.category",
+    "pk": 2,
+    "fields": {
+      "name": "Sports",
+      "slug": "sports",
+      "description": "Sports news, scores, and updates",
+      "color": "#10B981",
+      "is_active": true
+    }
+  },
+  {
+    "model": "newsapp.category",
+    "pk": 3,
+    "fields": {
+      "name": "Politics",
+      "slug": "politics",
+      "description": "Political news and analysis",
+      "color": "#EF4444",
+      "is_active": true
+    }
+  },
+  {
+    "model": "newsapp.category",
+    "pk": 4,
+    "fields": {
+      "name": "Entertainment",
+      "slug": "entertainment",
+      "description": "Entertainment news, movies, music, and celebrities",
+      "color": "#8B5CF6",
+      "is_active": true
+    }
+  },
+  {
+    "model": "newsapp.category",
+    "pk": 5,
+    "fields": {
+      "name": "Business",
+      "slug": "business",
+      "description": "Business news, finance, and economy",
+      "color": "#F59E0B",
+      "is_active": true
+    }
+  },
+  {
+    "model": "newsapp.category",
+    "pk": 6,
+    "fields": {
+      "name": "Health",
+      "slug": "health",
+      "description": "Health news, medical research, and wellness",
+      "color": "#06B6D4",
+      "is_active": true
+    }
+  },
+  {
+    "model": "newsapp.category",
+    "pk": 7,
+    "fields": {
+      "name": "World",
+      "slug": "world",
+      "description": "International news and global events",
+      "color": "#84CC16",
+      "is_active": true
+    }
+  },
+  {
+    "model": "newsapp.category",
+    "pk": 8,
+    "fields": {
+      "name": "Nepal",
+      "slug": "nepal",
+      "description": "Nepali news and local events",
+      "color": "#DC2626",
+      "is_active": true
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 1,
+    "fields": {
+      "name": "BBC News",
+      "slug": "bbc-news",
+      "website_url": "https://www.bbc.com/news",
+      "rss_feed_url": "http://feeds.bbci.co.uk/news/rss.xml",
+      "description": "Breaking news, analysis and features from the BBC",
+      "language": "en",
+      "country": "UK",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 2,
+    "fields": {
+      "name": "CNN",
+      "slug": "cnn",
+      "website_url": "https://www.cnn.com",
+      "rss_feed_url": "http://rss.cnn.com/rss/edition.rss",
+      "description": "CNN Breaking News, Latest News and Videos",
+      "language": "en",
+      "country": "US",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 3,
+    "fields": {
+      "name": "Reuters",
+      "slug": "reuters",
+      "website_url": "https://www.reuters.com",
+      "rss_feed_url": "https://feeds.reuters.com/reuters/topNews",
+      "description": "Reuters Top News",
+      "language": "en",
+      "country": "US",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 4,
+    "fields": {
+      "name": "TechCrunch",
+      "slug": "techcrunch",
+      "website_url": "https://techcrunch.com",
+      "rss_feed_url": "https://techcrunch.com/feed/",
+      "description": "Technology news and startup information",
+      "language": "en",
+      "country": "US",
+      "is_active": true,
+      "fetch_interval": 60
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 5,
+    "fields": {
+      "name": "ESPN",
+      "slug": "espn",
+      "website_url": "https://www.espn.com",
+      "rss_feed_url": "https://www.espn.com/espn/rss/news",
+      "description": "ESPN Sports News",
+      "language": "en",
+      "country": "US",
+      "is_active": true,
+      "fetch_interval": 60
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 6,
+    "fields": {
+      "name": "Onlinekhabar",
+      "slug": "onlinekhabar",
+      "website_url": "https://www.onlinekhabar.com",
+      "rss_feed_url": "https://www.onlinekhabar.com/feed",
+      "description": "Onlinekhabar - Nepali News Portal",
+      "language": "ne",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 7,
+    "fields": {
+      "name": "Setopati",
+      "slug": "setopati",
+      "website_url": "https://www.setopati.com",
+      "rss_feed_url": "https://www.setopati.com/rss",
+      "description": "Setopati - Nepali News",
+      "language": "ne",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 8,
+    "fields": {
+      "name": "Nagarik News",
+      "slug": "nagarik-news",
+      "website_url": "https://nagariknews.nagariknetwork.com",
+      "rss_feed_url": "https://nagariknews.nagariknetwork.com/rss",
+      "description": "Nagarik News - Nepali News Portal",
+      "language": "ne",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 9,
+    "fields": {
+      "name": "The Himalayan Times",
+      "slug": "himalayan-times",
+      "website_url": "https://thehimalayantimes.com",
+      "rss_feed_url": "https://thehimalayantimes.com/feed/",
+      "description": "The Himalayan Times - English News from Nepal",
+      "language": "en",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 10,
+    "fields": {
+      "name": "My Republica",
+      "slug": "my-republica",
+      "website_url": "https://myrepublica.nagariknetwork.com",
+      "rss_feed_url": "https://myrepublica.nagariknetwork.com/rss",
+      "description": "My Republica - English News from Nepal",
+      "language": "en",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 11,
+    "fields": {
+      "name": "Nepali Times",
+      "slug": "nepali-times",
+      "website_url": "https://www.nepalitimes.com",
+      "rss_feed_url": "https://www.nepalitimes.com/feed/",
+      "description": "Nepali Times - English News from Nepal",
+      "language": "en",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 60
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 12,
+    "fields": {
+      "name": "Kantipur",
+      "slug": "kantipur",
+      "website_url": "https://ekantipur.com",
+      "rss_feed_url": "https://ekantipur.com/rss",
+      "description": "Kantipur - Nepali News Portal",
+      "language": "ne",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 13,
+    "fields": {
+      "name": "BBC News Nepali",
+      "slug": "bbc-news-nepali",
+      "website_url": "https://www.bbc.com/nepali",
+      "rss_feed_url": "https://feeds.bbci.co.uk/nepali/rss.xml",
+      "description": "BBC News in Nepali",
+      "language": "ne",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 14,
+    "fields": {
+      "name": "Kathmandu Tribune",
+      "slug": "kathmandu-tribune",
+      "website_url": "https://kathmandutribune.com",
+      "rss_feed_url": "https://kathmandutribune.com/feed/",
+      "description": "Kathmandu Tribune - English News from Nepal",
+      "language": "en",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 60
+    }
+  },
+  {
+    "model": "newsapp.newssource",
+    "pk": 15,
+    "fields": {
+      "name": "Annapurna Post",
+      "slug": "annapurna-post",
+      "website_url": "https://www.annapurnapost.com",
+      "rss_feed_url": "https://www.annapurnapost.com/feed",
+      "description": "Annapurna Post - Nepali News",
+      "language": "ne",
+      "country": "Nepal",
+      "is_active": true,
+      "fetch_interval": 30
+    }
+  }
+]

@@ -1,0 +1,205 @@
+{% extends 'newsapp/base.html' %}
+
+{% block title %}About Top Story - Your News Aggregator{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto">
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-r from-primary to-secondary text-white rounded-lg p-6 md:p-12 mb-8">
+        <div class="text-center">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4">About Top Story</h1>
+            <p class="text-lg md:text-xl opacity-90">
+                Your comprehensive news aggregator bringing you the latest stories from around the world
+            </p>
+        </div>
+    </div>
+
+    <!-- Mission Section -->
+    <div class="bg-white rounded-lg p-6 md:p-8 shadow-md mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+            <i class="fas fa-bullseye mr-2 text-primary"></i>Our Mission
+        </h2>
+        <p class="text-gray-700 text-lg leading-relaxed mb-4">
+            Top Story is designed to be your one-stop destination for staying informed about the world around you. 
+            We aggregate news from multiple trusted sources, including comprehensive coverage of Nepali news and events, 
+            to provide you with a diverse and balanced perspective on current affairs.
+        </p>
+        <p class="text-gray-700 text-lg leading-relaxed">
+            Our goal is to save you time by bringing together the most important news stories in one place, 
+            while ensuring you have access to both international and local perspectives on the events that matter most.
+        </p>
+    </div>
+
+    <!-- Features Section -->
+    <div class="bg-white rounded-lg p-6 md:p-8 shadow-md mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+            <i class="fas fa-star mr-2 text-primary"></i>Key Features
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="flex items-start space-x-4">
+                <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-globe text-primary text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Global Coverage</h3>
+                    <p class="text-gray-600 text-sm">News from international sources including BBC, CNN, Reuters, and more.</p>
+                </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+                <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-mountain text-primary text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Nepali News</h3>
+                    <p class="text-gray-600 text-sm">Dedicated coverage of Nepali news from Onlinekhabar, Setopati, and other local sources.</p>
+                </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+                <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-th-large text-primary text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Categorized Content</h3>
+                    <p class="text-gray-600 text-sm">Organized by categories: Technology, Sports, Politics, Entertainment, Business, Health, and more.</p>
+                </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+                <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-search text-primary text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Smart Search</h3>
+                    <p class="text-gray-600 text-sm">Powerful search functionality to find articles by keywords, topics, or sources.</p>
+                </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+                <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-mobile-alt text-primary text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Mobile-First Design</h3>
+                    <p class="text-gray-600 text-sm">Responsive design optimized for mobile devices with smooth user experience.</p>
+                </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+                <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-clock text-primary text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Real-Time Updates</h3>
+                    <p class="text-gray-600 text-sm">Automatically updated content to keep you informed with the latest developments.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Statistics Section -->
+    <div class="bg-white rounded-lg p-6 md:p-8 shadow-md mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+            <i class="fas fa-chart-bar mr-2 text-primary"></i>Platform Statistics
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="text-center">
+                <div class="text-3xl md:text-4xl font-bold text-primary mb-2">{{ sources_count }}</div>
+                <div class="text-sm text-gray-600">News Sources</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl md:text-4xl font-bold text-primary mb-2">{{ articles_count }}</div>
+                <div class="text-sm text-gray-600">Articles</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl md:text-4xl font-bold text-primary mb-2">{{ categories_count }}</div>
+                <div class="text-sm text-gray-600">Categories</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl md:text-4xl font-bold text-primary mb-2">24/7</div>
+                <div class="text-sm text-gray-600">Updates</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- News Sources Section -->
+    <div class="bg-white rounded-lg p-6 md:p-8 shadow-md mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+            <i class="fas fa-newspaper mr-2 text-primary"></i>Our News Sources
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">International Sources</h3>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>BBC News</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>CNN</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Reuters</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>TechCrunch</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>ESPN</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">Nepali Sources</h3>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Onlinekhabar</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Setopati</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>Nagarik News</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>The Himalayan Times</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i>My Republica</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Technology Section -->
+    <div class="bg-white rounded-lg p-6 md:p-8 shadow-md mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+            <i class="fas fa-code mr-2 text-primary"></i>Built With Modern Technology
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="text-center p-4 bg-gray-50 rounded-lg">
+                <i class="fab fa-python text-3xl text-blue-500 mb-2"></i>
+                <div class="text-sm font-semibold text-gray-800">Django</div>
+            </div>
+            <div class="text-center p-4 bg-gray-50 rounded-lg">
+                <i class="fas fa-database text-3xl text-orange-500 mb-2"></i>
+                <div class="text-sm font-semibold text-gray-800">MySQL</div>
+            </div>
+            <div class="text-center p-4 bg-gray-50 rounded-lg">
+                <i class="fab fa-css3-alt text-3xl text-blue-400 mb-2"></i>
+                <div class="text-sm font-semibold text-gray-800">Tailwind CSS</div>
+            </div>
+            <div class="text-center p-4 bg-gray-50 rounded-lg">
+                <i class="fas fa-rss text-3xl text-orange-400 mb-2"></i>
+                <div class="text-sm font-semibold text-gray-800">RSS Feeds</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="bg-white rounded-lg p-6 md:p-8 shadow-md">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">
+            <i class="fas fa-envelope mr-2 text-primary"></i>Get in Touch
+        </h2>
+        <p class="text-gray-700 mb-6">
+            Have questions, suggestions, or feedback? We'd love to hear from you! 
+            Top Story is continuously evolving to better serve our readers.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <h3 class="font-semibold text-gray-800 mb-2">Features & Suggestions</h3>
+                <p class="text-sm text-gray-600">
+                    We're always looking to improve our platform. Share your ideas for new features or improvements.
+                </p>
+            </div>
+            <div>
+                <h3 class="font-semibold text-gray-800 mb-2">Technical Support</h3>
+                <p class="text-sm text-gray-600">
+                    Experiencing issues? Let us know and we'll help you get back to staying informed.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
